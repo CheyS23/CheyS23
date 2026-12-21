@@ -20,7 +20,7 @@ Both projects are in progress. What is built so far runs in a browser, with noth
 Indian statutes repeat and contradict each other, and courts spend years deciding which one wins. Parallax reads one Act against a library of 79 and shows where provisions are duplicated, overlap, or set different terms for the same thing.
 
 - **Find overlaps**: type the name of one Act and it is checked against every other text in the library, with the most overlapping ranked first. [The Code on Wages](https://cheys23.github.io/Parallax/#compare~code-on-wages-2019~all) brings up the other three labour codes.
-- **Documented conflicts**: [seven real cases](https://cheys23.github.io/Parallax/#cases) where two Acts collided and a court had to choose, each linked to the provisions on both sides.
+- **Documented conflicts**: [seven real cases](https://cheys23.github.io/Parallax/#cases) where two or more Acts collided and a court had to choose, each linked to the provisions on both sides.
 
 - **Library**: 79 Acts and sets of rules, found by State, by area of law (family, commercial, insurance, property, labour, criminal and more) or by typing a name. Each text is laid out section by section, with full-text search across the library.
 - **Compare**: pick two Acts and see matching provisions side by side, labelled near-duplicate, substantial overlap or related, with shared wording highlighted. [Hindu Marriage Act against Special Marriage Act](https://cheys23.github.io/Parallax/#compare~hindu-marriage-act-1955~special-marriage-act-1954) finds 19 near-duplicate provisions.
