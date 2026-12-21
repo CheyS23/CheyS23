@@ -1,8 +1,8 @@
 ## Hi, I'm Chey
 
-I build tools for reading and analysing legislation, and a running game for fun. I design each project and build it with Claude Code.
+I design and build software for reading and analysing legislation, alongside an audio-led running game for iPhone. I lead the design of each project and develop it with Claude Code.
 
-## Legal projects
+## Legal technology
 
 ### Rulebook and Statute Redundancy Explorer
 
@@ -23,7 +23,7 @@ A reader for Indian legislation with a checker that compares Acts for duplicate,
 
 The scores measure wording, not law: they find candidates for review. The text has not been checked against later amendments.
 
-## Fun project
+## Game design and development
 
 <a href="https://cheys23.github.io/Tenacity/"><img src="https://cheys23.github.io/Tenacity/tenacity-card.png" alt="Tenacity: a running game for iPhone. A commentator calls your run live while something chases you." width="100%"></a>
 
