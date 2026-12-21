@@ -2,26 +2,38 @@
 
 I design and build software for reading and analysing legislation, alongside an audio-led running game for iPhone. I lead the design of each project and develop it with Claude Code.
 
+## Demos
+
+Everything here runs in a browser. Nothing to install.
+
+| Project | Start here | Also |
+| --- | --- | --- |
+| **Parallax**: finds where Indian laws overlap and conflict | **[Three-minute tour](https://cheys23.github.io/Parallax/#tour)** | [Live site](https://cheys23.github.io/Parallax/) · [Seven documented conflicts](https://cheys23.github.io/Parallax/#cases) · [Code](https://github.com/CheyS23/Parallax) |
+| **Tenacity**: a running game for iPhone | **[Two-minute video](https://cheys23.github.io/Tenacity/demo/tenacity-demo.mp4)** | [Playable web demo](https://cheys23.github.io/Tenacity/) · [Stories](https://github.com/CheyS23/Tenacity/tree/main/plots) · [Code](https://github.com/CheyS23/Tenacity) |
+
 ## Legal technology
 
 ### Parallax
 
-**[Open the live site](https://cheys23.github.io/Parallax/)** · **[See the code](https://github.com/CheyS23/Parallax)**
+**[Take the three-minute tour](https://cheys23.github.io/Parallax/#tour)** · **[Open the live site](https://cheys23.github.io/Parallax/)** · **[See the code](https://github.com/CheyS23/Parallax)**
 
-A reader for Indian legislation with a checker that compares Acts for duplicate, overlapping or possibly conflicting provisions.
+Indian statutes repeat and contradict each other, and courts spend years deciding which one wins. Parallax reads one Act against a library of 79 and shows where provisions are duplicated, overlap, or set different terms for the same thing.
+
+- **Find overlaps**: type the name of one Act and it is checked against every other text in the library, with the most overlapping ranked first. [The Code on Wages](https://cheys23.github.io/Parallax/#compare~code-on-wages-2019~all) brings up the other three labour codes.
+- **Documented conflicts**: [seven real cases](https://cheys23.github.io/Parallax/#cases) where two Acts collided and a court had to choose, each linked to the provisions on both sides.
 
 - **Library**: 79 Acts and sets of rules, found by State, by area of law (family, commercial, insurance, property, labour, criminal and more) or by typing a name. Each text is laid out section by section, with full-text search across the library.
 - **Compare**: pick two Acts and see matching provisions side by side, labelled near-duplicate, substantial overlap or related, with shared wording highlighted. [Hindu Marriage Act against Special Marriage Act](https://cheys23.github.io/Parallax/#compare~hindu-marriage-act-1955~special-marriage-act-1954) finds 19 near-duplicate provisions.
-- **Possible conflicts**: clauses that say nearly the same thing but differ in a figure, a time limit, shall or may. [Code on Wages against Code on Social Security](https://cheys23.github.io/Parallax/#compare~code-on-wages-2019~social-security-code-2020) shows a three-year limit in one and two years in the other.
+- **Possible conflicts**: clauses that say nearly the same thing but differ in a figure, a time limit, shall or may, and provisions on the same subject that set a different time limit, fine or prison term however they are worded. [Code on Wages against Code on Social Security](https://cheys23.github.io/Parallax/#compare~code-on-wages-2019~social-security-code-2020) shows a three-year limit in one and two years in the other.
 - **Paste or upload**: compare any two texts that are not in the library, as `.txt`, `.pdf` or `.docx`. Nothing leaves your browser.
 
 | Part | With |
 | --- | --- |
 | Site | Plain HTML, CSS and JavaScript on GitHub Pages, no build step |
-| Scoring | TF-IDF cosine similarity and shared three-word phrases, with clause-level checks for conflicts |
+| Scoring | TF-IDF cosine similarity over words and over legal concepts, shared three-word phrases, and clause-level checks for conflicts |
 | Texts | Python scripts that import section-level text from India Code and other official sources |
 
-The scores measure wording, not law: they find candidates for review. The text has not been checked against later amendments.
+The scores measure wording and stated terms, not law: they find candidates for review. The library is a selection, not the whole statute book, and the text has not been checked against later amendments.
 
 ## Game design and development
 
