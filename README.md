@@ -1,12 +1,39 @@
-<a href="https://cheys23.github.io/Tenacity/"><img src="https://cheys23.github.io/Tenacity/tenacity-card.png" alt="Tenacity: a running game for iPhone. A commentator calls your run live while something chases you." width="100%"></a>
-
 ## Hi, I'm Chey
 
-I'm building **[Tenacity](https://github.com/CheyS23/Tenacity)**, a running game for iPhone. You pick a mission, put your headphones in, and a commentator calls your run live while something chases you. Slow down and the chaser closes in. Every few minutes a siren goes, and you have 20 seconds to sprint.
+I build tools for reading and analysing legislation, and a running game for fun. I design each project and build it with Claude Code.
+
+## Legal projects
+
+### Rulebook and Statute Redundancy Explorer
+
+**[Open the live site](https://cheys23.github.io/statute-redundancy-explorer/)** · **[See the code](https://github.com/CheyS23/statute-redundancy-explorer)**
+
+A reader for Indian legislation with a checker that compares Acts for duplicate, overlapping or possibly conflicting provisions.
+
+- **Rulebook**: 79 Acts and sets of rules, found by State, by area of law (family, commercial, insurance, property, labour, criminal and more) or by typing a name. Each text is laid out section by section, with full-text search across the library.
+- **Compare**: pick two Acts and see matching provisions side by side, labelled near-duplicate, substantial overlap or related, with shared wording highlighted. [Hindu Marriage Act against Special Marriage Act](https://cheys23.github.io/statute-redundancy-explorer/#compare~hindu-marriage-act-1955~special-marriage-act-1954) finds 19 near-duplicate provisions.
+- **Possible conflicts**: clauses that say nearly the same thing but differ in a figure, a time limit, shall or may. [Code on Wages against Code on Social Security](https://cheys23.github.io/statute-redundancy-explorer/#compare~code-on-wages-2019~social-security-code-2020) shows a three-year limit in one and two years in the other.
+- **Paste or upload**: compare any two texts that are not in the library, as `.txt`, `.pdf` or `.docx`. Nothing leaves your browser.
+
+| Part | With |
+| --- | --- |
+| Site | Plain HTML, CSS and JavaScript on GitHub Pages, no build step |
+| Scoring | TF-IDF cosine similarity and shared three-word phrases, with clause-level checks for conflicts |
+| Texts | Python scripts that import section-level text from India Code and other official sources |
+
+The scores measure wording, not law: they find candidates for review. The text has not been checked against later amendments.
+
+## Fun project
+
+<a href="https://cheys23.github.io/Tenacity/"><img src="https://cheys23.github.io/Tenacity/tenacity-card.png" alt="Tenacity: a running game for iPhone. A commentator calls your run live while something chases you." width="100%"></a>
+
+### Tenacity
+
+**[Tenacity](https://github.com/CheyS23/Tenacity)** is a running game for iPhone. You pick a mission, put your headphones in, and a commentator calls your run live while something chases you. Slow down and the chaser closes in. Every few minutes a siren goes, and you have 20 seconds to sprint.
 
 **[Play the web demo](https://cheys23.github.io/Tenacity/)** · **[Watch the 2-minute video](https://cheys23.github.io/Tenacity/demo/tenacity-demo.mp4)** · **[See the code](https://github.com/CheyS23/Tenacity)** · **[Read the stories](https://github.com/CheyS23/Tenacity/tree/main/plots)**
 
-### What's in it
+#### What's in it
 
 - **Three missions**: Dead City (zombies), The Landing (aliens) and Station Zero (a failing space station). Each has its own commentator and a story told differently by day and by night.
 - **A game that follows how you move**: an adaptive pace baseline, the chaser's gap, loot with a multiplier, 20-second sprints with a spoken countdown, power-ups, and a grade from S to C.
@@ -14,7 +41,7 @@ I'm building **[Tenacity](https://github.com/CheyS23/Tenacity)**, a running game
 - **Voices**: the phone's voice shaped line by line, optional ElevenLabs voices with your own key, or the lines recorded in your own voice.
 - **Also**: the real weather where you run, a daily streak, invite links, and kilometres or miles.
 
-### How it's built
+#### How it's built
 
 | Part | With |
 | --- | --- |
@@ -23,6 +50,6 @@ I'm building **[Tenacity](https://github.com/CheyS23/Tenacity)**, a running game
 | Web demo | The game's rules ported to plain JavaScript, with the Web Speech API, on GitHub Pages |
 | Weather | Open-Meteo, no key needed |
 
-I design the game and direct its stories and sound, and I build it with Claude Code.
+I design the game and direct its stories and sound.
 
 **Status:** a working prototype, tested in the iOS Simulator. Next: a real outdoor run on a phone, final voices and composed music.
