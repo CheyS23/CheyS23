@@ -6,13 +6,13 @@ I design and build software for reading and analysing legislation, alongside an 
 
 ### Concord
 
-**[Open the live site](https://cheys23.github.io/concord/)** · **[See the code](https://github.com/CheyS23/concord)**
+**[Open the live site](https://cheys23.github.io/Concord/)** · **[See the code](https://github.com/CheyS23/Concord)**
 
 A reader for Indian legislation with a checker that compares Acts for duplicate, overlapping or possibly conflicting provisions.
 
 - **Library**: 79 Acts and sets of rules, found by State, by area of law (family, commercial, insurance, property, labour, criminal and more) or by typing a name. Each text is laid out section by section, with full-text search across the library.
-- **Compare**: pick two Acts and see matching provisions side by side, labelled near-duplicate, substantial overlap or related, with shared wording highlighted. [Hindu Marriage Act against Special Marriage Act](https://cheys23.github.io/concord/#compare~hindu-marriage-act-1955~special-marriage-act-1954) finds 19 near-duplicate provisions.
-- **Possible conflicts**: clauses that say nearly the same thing but differ in a figure, a time limit, shall or may. [Code on Wages against Code on Social Security](https://cheys23.github.io/concord/#compare~code-on-wages-2019~social-security-code-2020) shows a three-year limit in one and two years in the other.
+- **Compare**: pick two Acts and see matching provisions side by side, labelled near-duplicate, substantial overlap or related, with shared wording highlighted. [Hindu Marriage Act against Special Marriage Act](https://cheys23.github.io/Concord/#compare~hindu-marriage-act-1955~special-marriage-act-1954) finds 19 near-duplicate provisions.
+- **Possible conflicts**: clauses that say nearly the same thing but differ in a figure, a time limit, shall or may. [Code on Wages against Code on Social Security](https://cheys23.github.io/Concord/#compare~code-on-wages-2019~social-security-code-2020) shows a three-year limit in one and two years in the other.
 - **Paste or upload**: compare any two texts that are not in the library, as `.txt`, `.pdf` or `.docx`. Nothing leaves your browser.
 
 | Part | With |
