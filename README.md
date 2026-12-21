@@ -1,10 +1,10 @@
 ## Hi, I'm Chey
 
-I design and build software for reading and analysing legislation, alongside an audio-led running game for iPhone. I lead the design of each project and develop it with Claude Code.
+I design and build software for reading and analysing legislation, alongside an audio-led running game for iPhone. I lead the design of each project and develop it with Claude Code. Both are projects in progress: working prototypes you can try now, still being built.
 
 ## Demos
 
-Everything here runs in a browser. Nothing to install.
+Both projects are in progress. What is built so far runs in a browser, with nothing to install.
 
 | Project | Start here | Also |
 | --- | --- | --- |
@@ -35,6 +35,8 @@ Indian statutes repeat and contradict each other, and courts spend years decidin
 
 The scores measure wording and stated terms, not law: they find candidates for review. The library is a selection, not the whole statute book, and the text has not been checked against later amendments.
 
+**Status:** in progress, with a working site. Next: State Acts, the Acts the labour codes replaced, and a lawyer's review of a sample of flagged pairs.
+
 ## Game design and development
 
 <a href="https://cheys23.github.io/Tenacity/"><img src="https://cheys23.github.io/Tenacity/tenacity-card.png" alt="Tenacity: a running game for iPhone. A commentator calls your run live while something chases you." width="100%"></a>
@@ -64,4 +66,4 @@ The scores measure wording and stated terms, not law: they find candidates for r
 
 I design the game and direct its stories and sound.
 
-**Status:** a working prototype, tested in the iOS Simulator. Next: a real outdoor run on a phone, final voices and composed music.
+**Status:** in progress. A working prototype, tested in the iOS Simulator. Next: a real outdoor run on a phone, final voices and composed music.
